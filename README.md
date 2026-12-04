@@ -1,9 +1,7 @@
 <div align="center">
 
   <!-- Animated Header -->
-  <a href="https://enesaytekin.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Enes+Aytekin+%F0%9F%91%8B;Data+Engineering+%26+Analytics+Enthusiast;Building+ETL%2FELT+Pipelines+%26+Data+Warehouses;Future+MLOps+%26+AI+Infrastructure+Engineer" alt="Typing SVG" />
-  </a>
+  <a href="https://enesaytekin.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Enes+Aytekin+%F0%9F%91%8B;Data+Engineering+%26+Analytics+Enthusiast;Building+ETL%2FELT+Pipelines+%26+Data+Warehouses;Future+MLOps+%26+AI+Infrastructure+Engineer" alt="Typing SVG" /></a>
 
   <p align="center">
     4th-year Software Engineering student at <b>Istanbul Beykent University</b> focused on scalable data pipelines, dimensional modeling, and AI/ML infrastructure.
@@ -11,15 +9,7 @@
 
   <!-- Social & Contact Badges -->
   <p align="center">
-    <a href="https://enesaytekin.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/enes-aytekin-3346a6308/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:enesaytekin256@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
+    <a href="https://enesaytekin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/enes-aytekin-3346a6308/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:enesaytekin256@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   </p>
 
 </div>
@@ -52,16 +42,12 @@
 
 <table>
   <tr>
-    <td width="48%" align="center">
-      <a href="https://hfpulse.vercel.app">
-        <img src="./hf.png" alt="HF Pulse Live Catalog" width="100%" />
-      </a>
+    <td width="48%" align="left">
+      <a href="https://hfpulse.vercel.app"><img src="./hf.png" alt="HF Pulse Live Catalog" width="100%" /></a>
       <br /><br />
-      <img src="./all_in_one.svg" alt="HF Pulse Pipeline Architecture" width="100%" />
+      <a href="https://github.com/EnesAytekintr/all_in_one"><img src="./all_in_one.svg" alt="HF Pulse Pipeline Architecture" width="100%" /></a>
       <br /><br />
-      <a href="https://hfpulse.vercel.app">
-        <img src="https://img.shields.io/badge/LIVE_DEMO-FACC15?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo" />
-      </a>
+      <a href="https://github.com/EnesAytekintr/all_in_one"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a> <a href="https://hfpulse.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-FACC15?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo" /></a>
     </td>
     <td width="52%">
       <h3>📊 HF Pulse — Hugging Face Hub Data Pipeline</h3>
@@ -74,8 +60,10 @@
     </td>
   </tr>
   <tr>
-    <td width="48%" align="center">
-      <img src="./steam_dbt.png" alt="Steam Games Star Schema dbt Lineage" width="100%" />
+    <td width="48%" align="left">
+      <a href="https://github.com/EnesAytekintr/steam-dbt-pipeline"><img src="./steam_dbt.png" alt="Steam Games Star Schema dbt Lineage" width="100%" /></a>
+      <br /><br />
+      <a href="https://github.com/EnesAytekintr/steam-dbt-pipeline"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
     </td>
     <td width="52%">
       <h3>🎮 Steam Games Star Schema Data Warehouse</h3>
@@ -88,14 +76,10 @@
     </td>
   </tr>
   <tr>
-    <td width="48%" align="center">
-      <a href="https://github.com/EnesAytekintr/MyDataS">
-        <img src="./mydatas.png" alt="MyDataS Desktop App" width="100%" />
-      </a>
+    <td width="48%" align="left">
+      <a href="https://github.com/EnesAytekintr/MyDataS"><img src="./mydatas.png" alt="MyDataS Desktop App" width="100%" /></a>
       <br /><br />
-      <a href="https://github.com/EnesAytekintr/MyDataS">
-        <img src="https://img.shields.io/badge/GITHUB_REPO-MyDataS-10B981?style=for-the-badge&logo=github&logoColor=white" alt="MyDataS" />
-      </a>
+      <a href="https://github.com/EnesAytekintr/MyDataS"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
     </td>
     <td width="52%">
       <h3>🧹 MyDataS — Desktop EDA & Visualization Tool</h3>
@@ -108,16 +92,18 @@
     </td>
   </tr>
   <tr>
-    <td width="48%" align="center">
-      <img src="./request_management.png" alt="Request Management System" width="100%" />
+    <td width="48%" align="left">
+      <a href="https://github.com/EnesAytekintr/request_management_system_with_FastAPI"><img src="./request_management.png" alt="Request Management System FastAPI" width="100%" /></a>
+      <br /><br />
+      <a href="https://github.com/EnesAytekintr/request_management_system_with_FastAPI"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
     </td>
     <td width="52%">
-      <h3>🗂️ Request Management System</h3>
+      <h3>🗂️ Request Management System (FastAPI)</h3>
       <p>
-        Relational database-backed request tracking and workflow management system designed with normalized schemas, SQL constraints, and structured backend data handling.
+        RESTful request tracking and workflow management API built with FastAPI and relational database modeling, featuring structured endpoints, schema validation, and SQL-backed data persistence.
       </p>
       <p>
-        <code>SQL</code> <code>PostgreSQL</code> <code>Python</code> <code>Database Design</code>
+        <code>FastAPI</code> <code>Python</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>REST API</code>
       </p>
     </td>
   </tr>
@@ -128,6 +114,5 @@
 ### 📈 GitHub Metrics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=EnesAytekintr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnesAytekintr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EnesAytekintr&theme=tokyonight" alt="GitHub Stats" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EnesAytekintr&theme=tokyonight" alt="Top Languages" />
 </div>
